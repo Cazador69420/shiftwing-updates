@@ -1,19 +1,25 @@
-Ku7N7uDBJHcID8cqEj8yPXPEc8kh8CsygQoWewaF41HerdMRzcuT7J01LzC8j2g4AIhgJGxPEwK+OGRsnLiJl4kd5Z5BCkhwsv49oic/aDSCC/WAjqtQg0I9ytP+NPW7KZmVGL4fngi+jX1WYPP/X5oeEFhJ2XrI2Dd0Mbs7mAMNhvMIDGYRykvPsOTox9VmPp9DL+gcrigzyB6A8T990nYMFbx1KyS9OFnnrobDihJh9bbHzVWy5h2/5VWEKUSs08nQVA6PQrFU7z8XOezaPclnqHPR6E7mfL4Ll0Inzpd6MtVp1MGOO7nWAtIzNVNP3uXGoeIdtBfVxQ6lU1iVlRXOaxsu/nuRpvufdhldDO1RGc08n2SK+MFCwesyOxrHgzTL8btQ9sSc4x4yFs/mj1STm2LumrtiDK1JflvRovlefrOtX7zTsSsDe7Hs3IyE/8p9MlD1reDo0PcNYabdtkeWeWpNUEuXA7fpuZNithYoId7bgdre/nNvKWXWW/GQwqLbcs8fmH48YWQODdP3CvUQJTD7WvwIf6/EXPfNBeS8nCspKutHn6CWgezBVRwA3uWiP+VpRMtjEc+N85WnseeaLlB4VWF2sxOt3e/7ohz0FWeu6L9pI8CQM0TtzfTeVMD6TUln60ej+KQXwzaK0DPmNMrxZNlVx75fL7K5Y5k=
+nC7EZwQ/zUN8p9LxMk9HkNvSbUe2awAKqx6s2RriIKUU/qWEAQe76yX9IC1kY84PLkGvDb6IygV5scBe8em1bL/z0LDWMxHMSYnw9XTET8Hvxlf3w7wQ/eSvEbgArzjfGKfPquK4SdwOGw21gUp7CjbHR7X+JKF2Q5IDdhh1kC5WCKMsgWlk8FQZDHAI21LpGpIrp09iqY3KB4RhrQ3IOW5NQna+nMg1EJu1Ir1cWSDsrv8swQBqxYbcX/hTxanWUftWrK60y/lzijSptYegrEaOm4tYQyT2yzOtiZnmmvi8VPTNBMcguvpB4aFVgMSTt/p4ohAr1RSrlDwAVqUbpw/r4wb4DFqJ49lUpS37uNukCxpeCV92dNngXpRCwAcQH33GIHoD5oRxYbGZyu+mAiKGR7UvMLxB9nd1F6DcMijX6zwU95NBqx5RX77eKuVmz629lIYoecOfGEGxJA+ghdlhdKM/9DAv9pQCrTYIsLIpfxpJgMpHG+sGQ3oWQkNTw/4HeKIIwbfoluia/PmZE3NH53+WyDwEp+l4Di+uQEDuGx19Rggg9d8KxlkfzH+aj1DKEji7ylcisntGEMAVgmP/pj1U/yYV3QQyKFaeb3gpSDsrjJExKLHxyImt0EtsGnJloze9ubN1whROPnnEGsq7o69CpRHsKeEpzsYHNps=
 {
   "format": 1,
   "product": "shiftwing",
   "platform": "linux",
-  "version": "0.1.3",
-  "build": 4,
-  "date": "2026-12-07T16:53:30Z",
+  "version": "0.1.4",
+  "build": 5,
+  "date": "2026-12-07T19:44:20Z",
   "exe": "Shiftwing.x86_64",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-linux.zip",
   "notes": [
     {
+      "version": "0.1.4",
+      "build": 5,
+      "date": "2026-12-07T19:44:20Z",
+      "text": "Change class while knocked out (LB / RB), a missile lock and launch warning, missiles that fly as models, slower flying, look around during the countdown; online: capture the flag, joining a match that is running, and a list of servers. Both players need this update to play together."
+    },
+    {
       "version": "0.1.3",
-      "build": 4,
+      "build": 4.0,
       "date": "2026-12-07T16:53:30Z",
       "text": "A test of the update path: nothing in the game has changed."
     },
@@ -27,9 +33,9 @@ Ku7N7uDBJHcID8cqEj8yPXPEc8kh8CsygQoWewaF41HerdMRzcuT7J01LzC8j2g4AIhgJGxPEwK+OGRs
   "files": [
     {
       "p": "Shiftwing.pck",
-      "h": "74f3ba77649a2428d8c7c1abba21328e830018fe82f515d7243f865bcb1ab5de",
-      "s": 3121432,
-      "z": 2285218
+      "h": "467054bb9b7acb1d34be67ae7a6488cb1766dbda9e4ae1067ab4e9c75e1189af",
+      "s": 3149116,
+      "z": 2313103
     },
     {
       "p": "Shiftwing.x86_64",
@@ -46,7 +52,7 @@ Ku7N7uDBJHcID8cqEj8yPXPEc8kh8CsygQoWewaF41HerdMRzcuT7J01LzC8j2g4AIhgJGxPEwK+OGRs
     },
     {
       "p": "version.json",
-      "h": "7d2dc54ae9322bd2084080a2ce378831bd5dd21ff2cadcf3975bef936cb2e17b",
+      "h": "0623902a6044da002cc1c77e89aa5143bc4d29fb81ff02f3ece1df88a29cc6fc",
       "s": 59,
       "z": 81
     },
