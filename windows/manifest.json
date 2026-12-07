@@ -2,17 +2,23 @@
   "format": 1,
   "product": "shiftwing",
   "platform": "windows",
-  "version": "0.1.2",
-  "build": 3,
-  "date": "2026-12-07T15:54:08Z",
+  "version": "0.1.3",
+  "build": 4,
+  "date": "2026-12-07T16:53:30Z",
   "exe": "Shiftwing.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.1.3",
+      "build": 4,
+      "date": "2026-12-07T16:53:30Z",
+      "text": "A test of the update path: nothing in the game has changed."
+    },
+    {
       "version": "0.1.2",
-      "build": 3,
+      "build": 3.0,
       "date": "2026-12-07T15:54:08Z",
       "text": "The first release through the launcher: the new menu, and the lobby before the map."
     }
@@ -27,9 +33,9 @@
     },
     {
       "p": "Shiftwing.pck",
-      "h": "bc49b5f2a49129556d94f7148bcf7226ee54adfaa575b4f6f158807eb711710c",
+      "h": "74f3ba77649a2428d8c7c1abba21328e830018fe82f515d7243f865bcb1ab5de",
       "s": 3121432,
-      "z": 2285226
+      "z": 2285218
     },
     {
       "p": "assets.pck",
@@ -39,7 +45,7 @@
     },
     {
       "p": "version.json",
-      "h": "ca6faf250c25a2f51eba393b159f4fe54adf15c93d9b875bffd05cf780b2fb59",
+      "h": "7d2dc54ae9322bd2084080a2ce378831bd5dd21ff2cadcf3975bef936cb2e17b",
       "s": 59,
       "z": 81
     },
