@@ -2,17 +2,23 @@
   "format": 1,
   "product": "shiftwing",
   "platform": "linux",
-  "version": "0.1.4",
-  "build": 5,
-  "date": "2026-12-07T19:44:20Z",
+  "version": "0.1.5",
+  "build": 6,
+  "date": "2026-12-11T15:03:57Z",
   "exe": "Shiftwing.x86_64",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-linux.zip",
   "notes": [
     {
+      "version": "0.1.5",
+      "build": 6,
+      "date": "2026-12-11T15:03:57Z",
+      "text": "The Spire now has an air base on each side: park in one of your team's three hangars to change class mid-match. Bot drones no longer get stuck in the tree tops. Everyone in a match needs this update."
+    },
+    {
       "version": "0.1.4",
-      "build": 5,
+      "build": 5.0,
       "date": "2026-12-07T19:44:20Z",
       "text": "Change class while knocked out (LB / RB), a missile lock and launch warning, missiles that fly as models, slower flying, look around during the countdown; online: capture the flag, joining a match that is running, and a list of servers. Both players need this update to play together."
     },
@@ -32,9 +38,9 @@
   "files": [
     {
       "p": "Shiftwing.pck",
-      "h": "467054bb9b7acb1d34be67ae7a6488cb1766dbda9e4ae1067ab4e9c75e1189af",
-      "s": 3149116,
-      "z": 2313103
+      "h": "8ae26868c940e501f32de050b61eeab058bbbe1e500209db50c9ba87864dbbc8",
+      "s": 3155212,
+      "z": 2327476
     },
     {
       "p": "Shiftwing.x86_64",
@@ -45,13 +51,13 @@
     },
     {
       "p": "assets.pck",
-      "h": "6db70ef7bd73bad4946730e463d73277a06d1e38739e698d7bd13b2b3cd6bea4",
+      "h": "cc0f5fdd640b7fa3c4dfe536236c403ccb8da76e66dac235e4bc4cce7b1df376",
       "s": 318773340,
-      "z": 186662304
+      "z": 186668981
     },
     {
       "p": "version.json",
-      "h": "0623902a6044da002cc1c77e89aa5143bc4d29fb81ff02f3ece1df88a29cc6fc",
+      "h": "a6bac038b0935a7337c4022f5b1a7f6f5ede854615fb39b1608482d2691951dc",
       "s": 59,
       "z": 81
     },
@@ -231,9 +237,9 @@
     },
     {
       "p": "Assets/spire.world",
-      "h": "f0b2f52a3d361576b3399ba7ef34013f96adbcea56874a3c06af0855884e8757",
+      "h": "69506eb07675e59665977a2be244c85049d196174d0db69caf699421de6e873f",
       "s": 9814021,
-      "z": 6361831
+      "z": 6007981
     },
     {
       "p": "Assets/tern.world",
@@ -714,6 +720,48 @@
       "h": "a33b1bf42b053d456c19f92192420f8eb25060bc653be3bf1d562fed95a1c15d",
       "s": 879,
       "z": 324
+    },
+    {
+      "p": "Assets/base/asphalt_alb.png",
+      "h": "4dd825de1f8b42e34a9522c14a1292b530bb8fe0c0abdbf89eed14468cc1fa3d",
+      "s": 3060179,
+      "z": 3056357
+    },
+    {
+      "p": "Assets/base/asphalt_nrm.png",
+      "h": "f41b2f1fd3f0266b44eeeb727683cf46966daab2d9fb3b8cf990730d3f59f711",
+      "s": 2474112,
+      "z": 2470299
+    },
+    {
+      "p": "Assets/base/concrete_alb.png",
+      "h": "615a9d72e3648e14f516f29fc0d1cd314edb797cc188160adaddb08e25b04a90",
+      "s": 1920139,
+      "z": 1916320
+    },
+    {
+      "p": "Assets/base/concrete_nrm.png",
+      "h": "fe9703a1bc353d994c79a468a67f2301ea1a77c430c9f97a61db8d7e86ee8ede",
+      "s": 1726628,
+      "z": 1722803
+    },
+    {
+      "p": "Assets/base/hangar.glb",
+      "h": "32ec0505980f4b703edf6cfd91d5a3806608de9b6ee431649625c24ebf143093",
+      "s": 64764,
+      "z": 13083
+    },
+    {
+      "p": "Assets/base/metal_alb.png",
+      "h": "fc5423f1cf9cfa8ebf70055ec5bb5643e11286de04bf7337ab529e6bf1470128",
+      "s": 2093476,
+      "z": 2089657
+    },
+    {
+      "p": "Assets/base/metal_nrm.png",
+      "h": "c5179123cd34a3cfc0bc52f0ca2bb6642c7cfb784e8931f643e5b44d662c253b",
+      "s": 1792757,
+      "z": 1788935
     },
     {
       "p": "Assets/boats/aa.boat",

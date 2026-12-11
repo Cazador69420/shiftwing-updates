@@ -1,0 +1,1085 @@
+{
+  "format": 1,
+  "product": "shiftwing",
+  "platform": "windows",
+  "version": "0.1.5",
+  "build": 6,
+  "date": "2026-12-11T15:03:57Z",
+  "exe": "Shiftwing.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/ShiftwingLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.1.5",
+      "build": 6,
+      "date": "2026-12-11T15:03:57Z",
+      "text": "The Spire now has an air base on each side: park in one of your team's three hangars to change class mid-match. Bot drones no longer get stuck in the tree tops. Everyone in a match needs this update."
+    },
+    {
+      "version": "0.1.4",
+      "build": 5.0,
+      "date": "2026-12-07T19:44:20Z",
+      "text": "Change class while knocked out (LB / RB), a missile lock and launch warning, missiles that fly as models, slower flying, look around during the countdown; online: capture the flag, joining a match that is running, and a list of servers. Both players need this update to play together."
+    },
+    {
+      "version": "0.1.3",
+      "build": 4.0,
+      "date": "2026-12-07T16:53:30Z",
+      "text": "A test of the update path: nothing in the game has changed."
+    },
+    {
+      "version": "0.1.2",
+      "build": 3.0,
+      "date": "2026-12-07T15:54:08Z",
+      "text": "The first release through the launcher: the new menu, and the lobby before the map."
+    }
+  ],
+  "files": [
+    {
+      "p": "Shiftwing.exe",
+      "h": "0d3d3576b79faf65aeb4bd34c842bc21c5bad190bbcd010850b4feb58504ded1",
+      "s": 109127680,
+      "z": 36718335,
+      "x": true
+    },
+    {
+      "p": "Shiftwing.pck",
+      "h": "8ae26868c940e501f32de050b61eeab058bbbe1e500209db50c9ba87864dbbc8",
+      "s": 3155212,
+      "z": 2327476
+    },
+    {
+      "p": "assets.pck",
+      "h": "cc0f5fdd640b7fa3c4dfe536236c403ccb8da76e66dac235e4bc4cce7b1df376",
+      "s": 318773340,
+      "z": 186668981
+    },
+    {
+      "p": "version.json",
+      "h": "a6bac038b0935a7337c4022f5b1a7f6f5ede854615fb39b1608482d2691951dc",
+      "s": 59,
+      "z": 81
+    },
+    {
+      "p": "Assets/dirt8.hf",
+      "h": "d9a19bd474a0a3cc48df5bb74cd24c9873908d7f172043213515f56718a49eff",
+      "s": 3070653,
+      "z": 1320460
+    },
+    {
+      "p": "Assets/dirt8_fence.txt",
+      "h": "0d50aefe4cfca8ffd255b75cf46550838a5946a417e29c6580e868668a90d561",
+      "s": 4952,
+      "z": 1875
+    },
+    {
+      "p": "Assets/dirt8_line.txt",
+      "h": "f97c1d3d406d02d831b61adc8ce23737cccaacd785d303380014e610884338f3",
+      "s": 34829,
+      "z": 14654
+    },
+    {
+      "p": "Assets/dirt8_pipes.txt",
+      "h": "a9935fa116d3b43d6cac2825a1cf6a2c16c54fe656236d2eb2a6a5b35691d526",
+      "s": 30531,
+      "z": 12005
+    },
+    {
+      "p": "Assets/dirt8_props.txt",
+      "h": "49a154d6d5c3f052c2d55d349f45f8d52936e602d7a14a165f016e6f7fd6e76f",
+      "s": 683,
+      "z": 277
+    },
+    {
+      "p": "Assets/js7_nat.hf",
+      "h": "9d0d5b6c47876b3f1bccb13bb8a3764a7597e7c87d9d4127f636992389522171",
+      "s": 4402536,
+      "z": 991934
+    },
+    {
+      "p": "Assets/js7_nat_fence.txt",
+      "h": "396a7527f3592b87df6ff8b61ea840351e5e7a4fb35e2b345e72c155e40ef284",
+      "s": 7227,
+      "z": 2419
+    },
+    {
+      "p": "Assets/js7_nat_line.txt",
+      "h": "63485ec23ca441c7b1bec488dbde62f21772c469a264179706cf8fefcae871e1",
+      "s": 21097,
+      "z": 8954
+    },
+    {
+      "p": "Assets/lakeside.world",
+      "h": "a8f14638c9d10b716e8c2205b5f6981ee0b37de3bca223379ca7f07d23ef0c98",
+      "s": 11811861,
+      "z": 4805569
+    },
+    {
+      "p": "Assets/mycandy.hf",
+      "h": "e0c8abb5b19bb5c6ea0c2b5817d5b6b3f304faa4b291346311dfe1a5371c3eca",
+      "s": 6063513,
+      "z": 1231967
+    },
+    {
+      "p": "Assets/mycandy_fence.txt",
+      "h": "e07593e3dc732cb96bc3fe1398bc056c2e54abe63094348ea8c91af538aef2aa",
+      "s": 2071,
+      "z": 480
+    },
+    {
+      "p": "Assets/mycandy_line.txt",
+      "h": "028e1033d7d06c44e6c100bfbba21e89496d3fa1aa85f38432191d97b5f3af9f",
+      "s": 41456,
+      "z": 17306
+    },
+    {
+      "p": "Assets/mycandy_props.txt",
+      "h": "7c20b666014e07198c268824bd01cacb65b97d297b15fa8d3da52984b666118a",
+      "s": 731,
+      "z": 244
+    },
+    {
+      "p": "Assets/mycandy_road.rcm",
+      "h": "64c43cfa1c281f014726f8078ad6ebc3cd035ca4f01c6390d62d064ee5a0802a",
+      "s": 1773972,
+      "z": 348349
+    },
+    {
+      "p": "Assets/proving.hf",
+      "h": "e065690b35b979bf7d9799aba6e15f9ae0bb9a745efeedd4579cc59009cb5818",
+      "s": 10286673,
+      "z": 1501568
+    },
+    {
+      "p": "Assets/proving_asphalt.txt",
+      "h": "73c292fd2118879c5953e1b3fced8ba7a43b63ee911b4e0c2bdc25aa752992aa",
+      "s": 87,
+      "z": 109
+    },
+    {
+      "p": "Assets/proving_fence.txt",
+      "h": "726671d1d8fad061b6ebe3b631f17cbd08b37f4436d93a78c96f3f919d882a6f",
+      "s": 78,
+      "z": 100
+    },
+    {
+      "p": "Assets/proving_line.txt",
+      "h": "08d2d59ca177e0ce8ca529ece489dbefb0adc25f8e50dedac583f9f96cacc21a",
+      "s": 36425,
+      "z": 9206
+    },
+    {
+      "p": "Assets/proving_props.txt",
+      "h": "c045738f2c7763e2b900f7f06becc602a987b4cd8153ad3ee68af619e882651f",
+      "s": 7908,
+      "z": 854
+    },
+    {
+      "p": "Assets/ridgeline.hf",
+      "h": "6ca6836985751e646ee8bd4f480828a04b4f32fff3070baa61359159d0ec7f35",
+      "s": 6473058,
+      "z": 2562681
+    },
+    {
+      "p": "Assets/ridgeline_fence.txt",
+      "h": "f3fd8aed65002c6323e198a47ac72edd1e9210649918f3b7af92adbc8f3e6e50",
+      "s": 1509,
+      "z": 393
+    },
+    {
+      "p": "Assets/ridgeline_line.txt",
+      "h": "0cca2c07f6f60f7cbdc231ab2b403b702da2561aca2375d527edc5dd715e4f17",
+      "s": 24911,
+      "z": 7240
+    },
+    {
+      "p": "Assets/ridgeline_pipes.txt",
+      "h": "37a6083b089bcb9595ed1ba3757d983231127a7215b4d26f328f857bf1abf320",
+      "s": 33916,
+      "z": 9414
+    },
+    {
+      "p": "Assets/ridgeline_props.txt",
+      "h": "9be39a4dd25f3a1143d2225677123a7016b30b9dee74491c82d63a10d6e66ced",
+      "s": 5485,
+      "z": 1023
+    },
+    {
+      "p": "Assets/silverdollar.hf",
+      "h": "26fc188fa9917846a58bc681d0751f040d932a96c0d03e23a23645d8dd66eeb0",
+      "s": 5498808,
+      "z": 1724761
+    },
+    {
+      "p": "Assets/silverdollar_fence.txt",
+      "h": "31f0ff4a79d9536a0e264a926e4a58c544dc00acf0c99628868cafd6906eb687",
+      "s": 1514,
+      "z": 378
+    },
+    {
+      "p": "Assets/silverdollar_line.txt",
+      "h": "ee6c37756f35423d0ac40db54ac15ecabcc998dfc8cd4603514764c0d0ea744d",
+      "s": 20171,
+      "z": 8633
+    },
+    {
+      "p": "Assets/silverdollar_pipes.txt",
+      "h": "8f767b91732048ff5efefe3035dfa0728cbb86f05542af7785bca4453538018b",
+      "s": 24887,
+      "z": 9180
+    },
+    {
+      "p": "Assets/silverdollar_props.txt",
+      "h": "56c1f5efb4986c6c132c1b551276d430f364c5031713d726036714920150df29",
+      "s": 950,
+      "z": 289
+    },
+    {
+      "p": "Assets/spire.world",
+      "h": "69506eb07675e59665977a2be244c85049d196174d0db69caf699421de6e873f",
+      "s": 9814021,
+      "z": 6007981
+    },
+    {
+      "p": "Assets/tern.world",
+      "h": "2a25cb68b988ca2ff6c5afaf2071b6277e1f901bd90e41d97d8ae093c2d3100c",
+      "s": 54033021,
+      "z": 35485317
+    },
+    {
+      "p": "Assets/testdirt.hf",
+      "h": "73e8d5209680f34e94f7a0f5505e0293d0cf118f1268134f4d2fda773aa56792",
+      "s": 5774433,
+      "z": 58847
+    },
+    {
+      "p": "Assets/testdirt_line.txt",
+      "h": "3844a47b7675b09f71c28adf888047cc4ec28f4ae5edd127cfd146debbd6721e",
+      "s": 13418,
+      "z": 3869
+    },
+    {
+      "p": "Assets/testroad.hf",
+      "h": "9c5048ac5047662c694b522dec62b2e43807d1d4ed63cdd7aa499c29beff7813",
+      "s": 2152113,
+      "z": 29721
+    },
+    {
+      "p": "Assets/testroad_asphalt.txt",
+      "h": "16c0d0be9a048b395628039d695a918a6f64ffbef7e5329e8659fd8fc5b295e9",
+      "s": 78,
+      "z": 100
+    },
+    {
+      "p": "Assets/testroad_line.txt",
+      "h": "3844a47b7675b09f71c28adf888047cc4ec28f4ae5edd127cfd146debbd6721e",
+      "s": 13418,
+      "z": 3869
+    },
+    {
+      "p": "Assets/Hardware/battery_2s_450.glb",
+      "h": "9d42746b3527c6088b5548d06ee09c1f39c7e89099d8790a62674fb6d30b5932",
+      "s": 5468,
+      "z": 1290
+    },
+    {
+      "p": "Assets/Hardware/battery_3s_1300.glb",
+      "h": "a05970f662c1eee317aff23f3c5dc5716b95be7cb9514844085b97bb970ec54f",
+      "s": 5460,
+      "z": 1287
+    },
+    {
+      "p": "Assets/Hardware/battery_3s_2200.glb",
+      "h": "e543216a41366fb91ee789f16395c85ec1293b4f5c7fab57592d9f1b094a9df3",
+      "s": 5460,
+      "z": 1281
+    },
+    {
+      "p": "Assets/Hardware/battery_4s_2200.glb",
+      "h": "a9a17c5c4a914b387b64702cfbeaab65ca176a0f8450133a27d53030a03591b3",
+      "s": 5456,
+      "z": 1269
+    },
+    {
+      "p": "Assets/Hardware/battery_6s_1300.glb",
+      "h": "821701bc15f761644cf108f87112aadaa4203f4a1d6fb7d31680dbe0f9f4429c",
+      "s": 5452,
+      "z": 1267
+    },
+    {
+      "p": "Assets/Hardware/battery_6s_3300.glb",
+      "h": "8b86ccae011431267c8dbcbc1c47c682337cfe8f5770e2cdb80cdf1b5f86ce87",
+      "s": 5456,
+      "z": 1266
+    },
+    {
+      "p": "Assets/Hardware/esc_12a.glb",
+      "h": "33580928c82ea1a6d9b69ae7eda92fd69ee732803c56e74fa886db96f488e2bc",
+      "s": 7128,
+      "z": 1718
+    },
+    {
+      "p": "Assets/Hardware/esc_30a.glb",
+      "h": "8fe5367571142329e9d21f81987a3d880687aa1363d7c7ab9be68bc3adc46ddd",
+      "s": 7124,
+      "z": 1712
+    },
+    {
+      "p": "Assets/Hardware/esc_60a.glb",
+      "h": "fff4f5b8ec85984b0fc84000253bb366cf72a5e2d1148271833cc218407f217e",
+      "s": 7128,
+      "z": 1704
+    },
+    {
+      "p": "Assets/Hardware/motor_2204.glb",
+      "h": "188335fff486904f70fb51d0894123225c9a1a49254974a7d476a008998e67a1",
+      "s": 49408,
+      "z": 7401
+    },
+    {
+      "p": "Assets/Hardware/motor_2212.glb",
+      "h": "f28aa80c3036c69a94bcf308073b3b861f139f2fc52e71d39aba198b319f7793",
+      "s": 49412,
+      "z": 7320
+    },
+    {
+      "p": "Assets/Hardware/motor_2814.glb",
+      "h": "706e30d950ff6412452eb91c9e841b25573f704eacae5c09e901ac96fc98cd71",
+      "s": 49416,
+      "z": 7368
+    },
+    {
+      "p": "Assets/Hardware/motor_3536.glb",
+      "h": "0b8f9bf0d8454e5cd6a6ce3052f12b1799e2a280faa7302b56954bf68eededb6",
+      "s": 49416,
+      "z": 7388
+    },
+    {
+      "p": "Assets/Hardware/motor_4250.glb",
+      "h": "a97ed78c92bc2bfa1a27b4f0b371b993799696fb8c5a67d717c9287b4ca09fe6",
+      "s": 49412,
+      "z": 7452
+    },
+    {
+      "p": "Assets/Hardware/prop_10x5.glb",
+      "h": "c1dbbfeefb336b49df6e432fb12095222a21a45f293b4664144a11ab7d8e7fa0",
+      "s": 19872,
+      "z": 13969
+    },
+    {
+      "p": "Assets/Hardware/prop_10x7.glb",
+      "h": "30830442ea7ce024906518ce9aaa19a4e55af58028efab446185b25ae708af7f",
+      "s": 19872,
+      "z": 13981
+    },
+    {
+      "p": "Assets/Hardware/prop_11x5.5.glb",
+      "h": "143321865c7ca97ecbd8aad3f02d6e7d345b7ae5a6cd41a98e995080f32be794",
+      "s": 19872,
+      "z": 13972
+    },
+    {
+      "p": "Assets/Hardware/prop_12x6.glb",
+      "h": "f58b2178bab9e2dee220e615e86ff0329ea15ce52a1eb0d99377d9d087ea810d",
+      "s": 19872,
+      "z": 13968
+    },
+    {
+      "p": "Assets/Hardware/prop_13x8.glb",
+      "h": "79affa05530e9181528345bf27f491e6c7bcbf86e920b214a2a33dec044adf62",
+      "s": 19868,
+      "z": 13925
+    },
+    {
+      "p": "Assets/Hardware/prop_14x7.glb",
+      "h": "847f8da54c9d92a142ae59f6d07f2d7f902d0ccd33761aa74450c3a3c7590026",
+      "s": 19868,
+      "z": 13943
+    },
+    {
+      "p": "Assets/Hardware/prop_5x4.5x3.glb",
+      "h": "b52a04356bc0e24b504f848f8f024a8191f01b320bb277900e84147c965a3328",
+      "s": 28408,
+      "z": 23142
+    },
+    {
+      "p": "Assets/Hardware/prop_6x4.glb",
+      "h": "d2a9aeaf59cf7140c95a950031a7a15e222118f6e6ecb0c01a06ae9157df5544",
+      "s": 19872,
+      "z": 13984
+    },
+    {
+      "p": "Assets/Hardware/prop_7x5.glb",
+      "h": "3686b925288279abbb726df08c9ab8d6145ba508012e4aba9220d809dc30dc38",
+      "s": 19872,
+      "z": 13965
+    },
+    {
+      "p": "Assets/Hardware/prop_8x4.glb",
+      "h": "3d3ef06c570185720cab5b504909de9527358bc0499afa989e0c2314a7d3dc38",
+      "s": 19872,
+      "z": 13972
+    },
+    {
+      "p": "Assets/Hardware/prop_8x6.glb",
+      "h": "3373838c3a50c96773eba2db4570fad35ca1ea99c006e9d5c37f494219bda647",
+      "s": 19872,
+      "z": 13968
+    },
+    {
+      "p": "Assets/Hardware/prop_8x8.glb",
+      "h": "beaf521c748a5b9defef6437ff6a29c90e04ade945a5c3a80ca8629a87cce4d7",
+      "s": 19872,
+      "z": 13974
+    },
+    {
+      "p": "Assets/Hardware/prop_9x4.7.glb",
+      "h": "5c949429ec5c1750aa6fd7ae0bc36b69a38062b241c898da0d01cfd32fe474ba",
+      "s": 19872,
+      "z": 13973
+    },
+    {
+      "p": "Assets/Hardware/prop_9x6.glb",
+      "h": "6057cda10779dcc7166b88b36ae4fc6f607421fc503e6731ff7823100178260b",
+      "s": 19872,
+      "z": 13956
+    },
+    {
+      "p": "Assets/Hardware/prop_9x7.glb",
+      "h": "8bee5a11af6bfad05235b33ee067f376476ee5254d45a3585ce39597c776d858",
+      "s": 19872,
+      "z": 13963
+    },
+    {
+      "p": "Assets/Hardware/rx_6ch.glb",
+      "h": "24d09f59dba088259657b0adc57e1c491dc807c48283074415f0beba6c76e399",
+      "s": 3516,
+      "z": 1142
+    },
+    {
+      "p": "Assets/Hardware/servo_17g.glb",
+      "h": "115b01c7bdb3677e01840c6a7cf1557607dce3c0a6fface220b053bda19902c7",
+      "s": 11172,
+      "z": 2718
+    },
+    {
+      "p": "Assets/Hardware/servo_5g.glb",
+      "h": "397b2cb71d41adcfde81058a88564bb82ee2cbade219e5ef024b5d14f979677f",
+      "s": 11176,
+      "z": 2740
+    },
+    {
+      "p": "Assets/Hardware/servo_9g.glb",
+      "h": "e101235ef174f8bd32bf4c2b7097de381f66349e007178846ca02d4b7d90105e",
+      "s": 11176,
+      "z": 2749
+    },
+    {
+      "p": "Assets/Hardware/wheel_1.5in.glb",
+      "h": "789e03a1752edb84a060cc832b2ae67946a0d290b94e8dc78f6eb8b902b3ca94",
+      "s": 7964,
+      "z": 2832
+    },
+    {
+      "p": "Assets/Hardware/wheel_2.5in.glb",
+      "h": "360485cf9fae51b6fd3f445f294d6c7d794a1642149957fdd733496698f9322f",
+      "s": 7952,
+      "z": 2821
+    },
+    {
+      "p": "Assets/Hardware/wheel_2in.glb",
+      "h": "16623d890aee8163f7d354b92319b7b1cde154c18e7f682ee0ebaf8f6a8d4af0",
+      "s": 7956,
+      "z": 2827
+    },
+    {
+      "p": "Assets/Hardware/wheel_3in.glb",
+      "h": "34fa92dc58a348b07d047fe9878ba3c020986206d7f9b5de7cc153fe7c4a18ea",
+      "s": 7956,
+      "z": 2798
+    },
+    {
+      "p": "Assets/Hardware/wheel_4in.glb",
+      "h": "a073a5b41978d0abbca0730fdcde053e4f682bc182ae93d73f57f9e2a73029da",
+      "s": 7956,
+      "z": 2838
+    },
+    {
+      "p": "Assets/Kits/jet.glb",
+      "h": "d7b867d583f1fe51b93fcc389ce0b4fdd517d44a7252bfbc5378b001b6c41836",
+      "s": 166120,
+      "z": 35935
+    },
+    {
+      "p": "Assets/Kits/racer.glb",
+      "h": "bc82e6b7819a02f0cf9115bc12e6574ec1c31a19d0ec3e0c0f2391fd31b3b11f",
+      "s": 93312,
+      "z": 23094
+    },
+    {
+      "p": "Assets/Menu/track_dirt8.png",
+      "h": "3abc9c4aad92e46bb41007fa0e4997ba691417a69849d125d965473dfe30b9ce",
+      "s": 929202,
+      "z": 925326
+    },
+    {
+      "p": "Assets/Menu/track_mx.png",
+      "h": "f5196bd99e2f05da4224ab3c240d67d425fc858ab3ce390ab4104d0d76b504ee",
+      "s": 1019726,
+      "z": 1019748
+    },
+    {
+      "p": "Assets/Menu/track_mycandy.png",
+      "h": "3c0e4006c9ce3ee2124853e11197d55eb2b44ab5cb7591e9ccefd01851cfc5f5",
+      "s": 681740,
+      "z": 677780
+    },
+    {
+      "p": "Assets/Menu/track_proving.png",
+      "h": "0df49ecc0af02b2fc199479adb06692f361abdd8df551d648e22eb3e1fcd3341",
+      "s": 432748,
+      "z": 432770
+    },
+    {
+      "p": "Assets/Menu/track_ridgeline.png",
+      "h": "b1ec00e755c9ce9cf9762023f49ef0c8c54229f55d08b8d5afbcce39d6c5771c",
+      "s": 658948,
+      "z": 658970
+    },
+    {
+      "p": "Assets/Menu/track_silverdollar.png",
+      "h": "934d2a14196d5a56d6d640e12725dcd68021d1db54ee976a3445b73826934be7",
+      "s": 716365,
+      "z": 716387
+    },
+    {
+      "p": "Assets/Menu/track_testdirt.png",
+      "h": "72a4ff0cc0802151c341716dcf529209be90dae6a2dd20312008935da443124e",
+      "s": 44611,
+      "z": 44633
+    },
+    {
+      "p": "Assets/Menu/track_testroad.png",
+      "h": "a30f47e460c5aa2e61aed3b9eeeddff3648190b78a066766bd87593f85bd23b7",
+      "s": 44565,
+      "z": 44587
+    },
+    {
+      "p": "Assets/Menu/track_touring.png",
+      "h": "04d4f52e3986e4925e4c59e164016697605aa9a24f0558904b71a166f8ea1c8f",
+      "s": 1023624,
+      "z": 1023646
+    },
+    {
+      "p": "Assets/Terrain/clay_alb.png",
+      "h": "92d981e8a40c8ce0aa2291aad6c76648b2f0d09e53b9f8dcfcabcdebcdabe830",
+      "s": 7514051,
+      "z": 7514136
+    },
+    {
+      "p": "Assets/Terrain/clay_nrm.png",
+      "h": "1ab18b8a4c667d7314023cfd1b71383b0fd9a742f42b9e3e5a259c7340afd759",
+      "s": 9365848,
+      "z": 9365942
+    },
+    {
+      "p": "Assets/Terrain/clay_orm.png",
+      "h": "5bf0656926a03fab9692452e8823218d2be9fb703fc86c07c827d06a045053e7",
+      "s": 4421079,
+      "z": 4421137
+    },
+    {
+      "p": "Assets/Terrain/dirt_alb.png",
+      "h": "47e1ecba0c2e6eeafb3c138b76e618c358ad0be5b486940c0cfa2d9b0b99c86f",
+      "s": 6441368,
+      "z": 6437585
+    },
+    {
+      "p": "Assets/Terrain/dirt_nrm.png",
+      "h": "ebd9418bff080e140f98b8a51e1bbf567280967461ac89a3a78e438d8936f1b0",
+      "s": 10642337,
+      "z": 10638599
+    },
+    {
+      "p": "Assets/Terrain/dirt_orm.png",
+      "h": "8630ba629595bb47c8aff46a71594b83b6c6b99e0f313aa8fe292308f019f2d1",
+      "s": 6821226,
+      "z": 6817453
+    },
+    {
+      "p": "Assets/Terrain/grass_alb.png",
+      "h": "1560ca5372f79eb00ba665476c5b1e480aa5c6f609bd1415a795e90a40345ec9",
+      "s": 10148792,
+      "z": 10145042
+    },
+    {
+      "p": "Assets/Terrain/grass_nrm.png",
+      "h": "13c8e69a5eef1ac3b8953177574ceb6bed62d84f92919d608de9234eb3374b30",
+      "s": 12312738,
+      "z": 12309009
+    },
+    {
+      "p": "Assets/Terrain/grass_orm.png",
+      "h": "e3e32a4290655493989e4b8062f94962d83f1d6ecb19451387221010b5ae1fad",
+      "s": 6986559,
+      "z": 6982785
+    },
+    {
+      "p": "Assets/Terrain/macro.png",
+      "h": "13282ca8aaf5744f14eb6361dfa3e480e324df7cc7757ea5c96cd86bc18d57be",
+      "s": 604271,
+      "z": 600278
+    },
+    {
+      "p": "Assets/Terrain/tread_hgt.png",
+      "h": "d1f67e1f1e9c7f26a9224759b55f2474e30d79c94e94ab21020fcdfa186610a2",
+      "s": 295197,
+      "z": 291096
+    },
+    {
+      "p": "Assets/Terrain/tread_nrm.png",
+      "h": "3fe9161285ade6006d403d3b475a927333f34fcf756fce5fd04ee7158b04f2df",
+      "s": 1300958,
+      "z": 1297136
+    },
+    {
+      "p": "Assets/Terrain/ground/g0_grass_alb.png",
+      "h": "5e2533bf3a9062f4799a344798a2bd8d55b43e480bfdc081a56437f833bd6633",
+      "s": 3114387,
+      "z": 3110574
+    },
+    {
+      "p": "Assets/Terrain/ground/g0_grass_nrm.png",
+      "h": "ad6b8bdbc7d9f67ae0dff2d3447f33e2ac73332228e2d5c55505d3350226f132",
+      "s": 2657702,
+      "z": 2653889
+    },
+    {
+      "p": "Assets/Terrain/ground/g1_dirt_alb.png",
+      "h": "50b2bc9b6daedd749f16efbdef09357910231bdd9c3985c6cf2a671e022a66ee",
+      "s": 2633814,
+      "z": 2630004
+    },
+    {
+      "p": "Assets/Terrain/ground/g1_dirt_nrm.png",
+      "h": "59f66eac57d634542ae9591298e2fad5b251bbe3deb73683a6486ec395897266",
+      "s": 2314127,
+      "z": 2310311
+    },
+    {
+      "p": "Assets/Terrain/ground/g2_sand_alb.png",
+      "h": "c7ca19ff4af5c217a2e5983fe4ef7f250a13bb1c68ee2d68c0b0c83cfd8165a1",
+      "s": 2706863,
+      "z": 2703050
+    },
+    {
+      "p": "Assets/Terrain/ground/g2_sand_nrm.png",
+      "h": "020487ab21b8f3d87b1a311d320117e3c58440170212f165c3d5ed5226a16ec5",
+      "s": 2110902,
+      "z": 2107071
+    },
+    {
+      "p": "Assets/Terrain/ground/g3_jungle_alb.png",
+      "h": "3b0bc0acca8df1882e12f0f6c297b9e89db7e207b5fb862398b03938d14b4fcc",
+      "s": 3325025,
+      "z": 3321224
+    },
+    {
+      "p": "Assets/Terrain/ground/g3_jungle_nrm.png",
+      "h": "bda1cb88de1f07d3d1380d8c1fb8f4d05ffee87ebb1a05de63890b4202cc497b",
+      "s": 2675431,
+      "z": 2671624
+    },
+    {
+      "p": "Assets/Terrain/ground/g4_rock_alb.png",
+      "h": "d24c7c7f15d59a95e06b1762740775181cb475a0393a7436ad4870386e05ddc8",
+      "s": 2342064,
+      "z": 2338257
+    },
+    {
+      "p": "Assets/Terrain/ground/g4_rock_nrm.png",
+      "h": "db93fae73cceb5063ae87eeb5ecf73dcbaa278c41b8f58802497a848de5b24f7",
+      "s": 2193738,
+      "z": 2189925
+    },
+    {
+      "p": "Assets/Terrain/ground/g5_gravel_alb.png",
+      "h": "ff592e2403b27c9f39827e827bae83b633169735aebd6ff779d428be521db26a",
+      "s": 3548062,
+      "z": 3544258
+    },
+    {
+      "p": "Assets/Terrain/ground/g5_gravel_nrm.png",
+      "h": "fadcf09a41c77a52ab9c13f5dfc6319b207b35923fb991addd1e8a7f4a1b9f87",
+      "s": 2749511,
+      "z": 2745695
+    },
+    {
+      "p": "Assets/Terrain/ground/ground.json",
+      "h": "a33b1bf42b053d456c19f92192420f8eb25060bc653be3bf1d562fed95a1c15d",
+      "s": 879,
+      "z": 324
+    },
+    {
+      "p": "Assets/base/asphalt_alb.png",
+      "h": "4dd825de1f8b42e34a9522c14a1292b530bb8fe0c0abdbf89eed14468cc1fa3d",
+      "s": 3060179,
+      "z": 3056357
+    },
+    {
+      "p": "Assets/base/asphalt_nrm.png",
+      "h": "f41b2f1fd3f0266b44eeeb727683cf46966daab2d9fb3b8cf990730d3f59f711",
+      "s": 2474112,
+      "z": 2470299
+    },
+    {
+      "p": "Assets/base/concrete_alb.png",
+      "h": "615a9d72e3648e14f516f29fc0d1cd314edb797cc188160adaddb08e25b04a90",
+      "s": 1920139,
+      "z": 1916320
+    },
+    {
+      "p": "Assets/base/concrete_nrm.png",
+      "h": "fe9703a1bc353d994c79a468a67f2301ea1a77c430c9f97a61db8d7e86ee8ede",
+      "s": 1726628,
+      "z": 1722803
+    },
+    {
+      "p": "Assets/base/hangar.glb",
+      "h": "32ec0505980f4b703edf6cfd91d5a3806608de9b6ee431649625c24ebf143093",
+      "s": 64764,
+      "z": 13083
+    },
+    {
+      "p": "Assets/base/metal_alb.png",
+      "h": "fc5423f1cf9cfa8ebf70055ec5bb5643e11286de04bf7337ab529e6bf1470128",
+      "s": 2093476,
+      "z": 2089657
+    },
+    {
+      "p": "Assets/base/metal_nrm.png",
+      "h": "c5179123cd34a3cfc0bc52f0ca2bb6642c7cfb784e8931f643e5b44d662c253b",
+      "s": 1792757,
+      "z": 1788935
+    },
+    {
+      "p": "Assets/boats/aa.boat",
+      "h": "b6ab9c0e81e7a0d4e85a3a4a27fb7a3ba0b204f6f4e08931d6ce5ad397ab0b08",
+      "s": 2344,
+      "z": 864
+    },
+    {
+      "p": "Assets/boats/destroyer.boat",
+      "h": "64582ee89157d415ba40a678dd8e03cd8ca4428c5cc796963dcbb2901ea5eacd",
+      "s": 3540,
+      "z": 1086
+    },
+    {
+      "p": "Assets/boats/landing.boat",
+      "h": "afcaee0f39b49fb23c6c5c5fca5823ebfc5d471721ad00e9ac9e8e654cf8dc2f",
+      "s": 1794,
+      "z": 688
+    },
+    {
+      "p": "Assets/boats/patrol.boat",
+      "h": "16b63be1b99d4182975b3761d1d94b5a44ef7f652f59c5e285e06741084eab50",
+      "s": 2165,
+      "z": 825
+    },
+    {
+      "p": "Assets/boats/uboat.boat",
+      "h": "beb699c94be2c8809a1fa31bc698c03503c5fb40b4e3eb404d11423fdcc34823",
+      "s": 2802,
+      "z": 950
+    },
+    {
+      "p": "Assets/plans/divebomber.plan",
+      "h": "f0f9f44c865cf52b9f012ca36e7d3a5c79f24bafe02d46b59071702171f8672b",
+      "s": 4483,
+      "z": 1344
+    },
+    {
+      "p": "Assets/plans/fighter.plan",
+      "h": "1ffe24673050242da20ae98b61d96f520f2c2d7fdcc194a13e46a7094160898c",
+      "s": 3906,
+      "z": 1280
+    },
+    {
+      "p": "Assets/plans/jet.plan",
+      "h": "4c8cd006dfba3a6357698029f73a8adacb1c2867a61a3292c94f6d9cdd60850d",
+      "s": 4403,
+      "z": 1551
+    },
+    {
+      "p": "Assets/plans/mshift.plan",
+      "h": "e4c37bbabd2159b15ccd063304ceedcfa38b9daee06a062033dbd4f0052d94c0",
+      "s": 3901,
+      "z": 1280
+    },
+    {
+      "p": "Assets/plans/racer.plan",
+      "h": "6198b787eefac3281bfd653f3bfc61cae9f2aba0e5712c8d7af09b6c5890001f",
+      "s": 3056,
+      "z": 1202
+    },
+    {
+      "p": "Assets/plans/trainer.plan",
+      "h": "8a63882d182587f75858d48615c35825f5df2775e2444e5115f3d77fa92f2999",
+      "s": 3252,
+      "z": 1187
+    },
+    {
+      "p": "Assets/rocks/rock0.glb",
+      "h": "d8cd0dd2aba3fe4b32e01cfb9d9eb2f9e0a404d89ff4b111f8c771d769caa2d6",
+      "s": 196520,
+      "z": 155932
+    },
+    {
+      "p": "Assets/rocks/rock0_alb.png",
+      "h": "116b42933e09df9378e38a4b1300ef87ef0c369e7d339de521cbb1e1af7d75fa",
+      "s": 1398881,
+      "z": 1395056
+    },
+    {
+      "p": "Assets/rocks/rock0_nrm.png",
+      "h": "26e8e06a6ccc9ce2d5b80ace41152c31c6bf230c8982aba2c04acb9ffc02ab8d",
+      "s": 1594090,
+      "z": 1590271
+    },
+    {
+      "p": "Assets/rocks/rock0_orm.png",
+      "h": "f3a75c5a53bd6871cc032bb41ac4a2f3de61ea5643122a8392923b11888fd192",
+      "s": 800803,
+      "z": 796437
+    },
+    {
+      "p": "Assets/rocks/rock1.glb",
+      "h": "13beae498c48249a5212291e11be558d34abd6a71ec201219791f386153878f8",
+      "s": 193396,
+      "z": 154267
+    },
+    {
+      "p": "Assets/rocks/rock1_alb.png",
+      "h": "eefc6464899e02531934f3104a04952716ccc9ad14eac83aaa005c2a320638bd",
+      "s": 1924433,
+      "z": 1920617
+    },
+    {
+      "p": "Assets/rocks/rock1_nrm.png",
+      "h": "61a5b6f7d9a980eb581339dc870c25199488cfd38967141141f8374ca6a549bf",
+      "s": 1786878,
+      "z": 1783059
+    },
+    {
+      "p": "Assets/rocks/rock1_orm.png",
+      "h": "7d47133c5e8ee63bf494d9d333936ca44d9c6ec5eff66530770943756e8556bc",
+      "s": 1428936,
+      "z": 1425111
+    },
+    {
+      "p": "Assets/rocks/rock2.glb",
+      "h": "94d9005ff1377a88a9cb68c5e44ee29f054ce6e643ac249fb6623c30510f07bc",
+      "s": 191572,
+      "z": 154187
+    },
+    {
+      "p": "Assets/rocks/rock2_alb.png",
+      "h": "1c848cffd5cd18b12ccce7a1131d4568dca4ff500dac45218ad4243a88b12e41",
+      "s": 1914489,
+      "z": 1910664
+    },
+    {
+      "p": "Assets/rocks/rock2_nrm.png",
+      "h": "6c60f4bc724f0d49fe9b446a05839ced519c452a12fb7ad6f20f613e09ed3fd8",
+      "s": 1841256,
+      "z": 1837434
+    },
+    {
+      "p": "Assets/rocks/rock2_orm.png",
+      "h": "e741d816d2f4979d92fb177fed1a6c9494aeafae1043b7e37ebe674b3e8864d6",
+      "s": 1410329,
+      "z": 1406506
+    },
+    {
+      "p": "Assets/rocks/rock3.glb",
+      "h": "9b8a54e804389234e344be6783aec9c39a1850550aa012e288c085a34822a890",
+      "s": 206744,
+      "z": 160765
+    },
+    {
+      "p": "Assets/rocks/rock3_alb.png",
+      "h": "3c18da28dbe07027709194da9081a587019c4bb626d524e5fca0c0c914ab58b7",
+      "s": 1957932,
+      "z": 1954110
+    },
+    {
+      "p": "Assets/rocks/rock3_nrm.png",
+      "h": "fab853954dca548804b486ecbe86e496c7cdd1b3e0352476a640a1bf903198be",
+      "s": 2149219,
+      "z": 2145404
+    },
+    {
+      "p": "Assets/rocks/rock3_orm.png",
+      "h": "426219dc59ffe97f798f31c27d2d8be6d145ba6bf088899086ee6838b69fdfdc",
+      "s": 1555784,
+      "z": 1551959
+    },
+    {
+      "p": "Assets/rocks/rock4.glb",
+      "h": "b26db9a9d086af47a338937d5a63b56ba2c8fa51059e92415185ca2940cc92c2",
+      "s": 211880,
+      "z": 163547
+    },
+    {
+      "p": "Assets/rocks/rock4_alb.png",
+      "h": "a7dacafc4a5a169fbbf9cf7abe6de38ddb8573e5f9d409389dbbbc58abb425bc",
+      "s": 2109221,
+      "z": 2105414
+    },
+    {
+      "p": "Assets/rocks/rock4_nrm.png",
+      "h": "c51e96307b76ada6e213dc0db9716bdea77eaed78af87d08e264048e8f54fe1d",
+      "s": 2139529,
+      "z": 2135716
+    },
+    {
+      "p": "Assets/rocks/rock4_orm.png",
+      "h": "8676b47cf53d8aff850cb67987f50fb46d5ac4b1deef73ead269ea17729a0307",
+      "s": 1605198,
+      "z": 1601370
+    },
+    {
+      "p": "Assets/rocks/rock5.glb",
+      "h": "b1df3714eeb819f83481f37aebcabc1dc08a76ab9494da025f98d84527900136",
+      "s": 224460,
+      "z": 171239
+    },
+    {
+      "p": "Assets/rocks/rock5_alb.png",
+      "h": "ecd82730fc4bc3fe4bd3aac7fb206ca6cbf94e0f2b120769f9eabcd45de51906",
+      "s": 1489433,
+      "z": 1485611
+    },
+    {
+      "p": "Assets/rocks/rock5_nrm.png",
+      "h": "b4e8586e2d61d6b7dbeadd070a102cd2dbd3afd591d228e00392e4bfcab95cfc",
+      "s": 1624679,
+      "z": 1620857
+    },
+    {
+      "p": "Assets/rocks/rock5_orm.png",
+      "h": "c92f3e120b0535360be01c1e37b082a716df0351088d9ea2346bc61b1c186488",
+      "s": 785676,
+      "z": 781749
+    },
+    {
+      "p": "Assets/rocks/rocks.json",
+      "h": "956bc4c2bd03d110355c8165e9f80608ff117ae667243d8d3739e79690c4a12d",
+      "s": 743,
+      "z": 228
+    },
+    {
+      "p": "Assets/shiftwing/h_shift.glb",
+      "h": "f205914b297bda0ff7a99ea22939438bb52738fc5f262bad6f21d3f541b48bb5",
+      "s": 842152,
+      "z": 333997
+    },
+    {
+      "p": "Assets/shiftwing/h_shift_sw_camo.png",
+      "h": "3e1fde28ed614e0d82b1fc210bc39353a49774e11a545aa6e6d504189f6dacd0",
+      "s": 167605,
+      "z": 167627
+    },
+    {
+      "p": "Assets/shiftwing/l_shift.glb",
+      "h": "c23829aeba41593441b5e9da9d368b567b99e0c8e6b068edf4f8eb7e12e2bf90",
+      "s": 857652,
+      "z": 308933
+    },
+    {
+      "p": "Assets/shiftwing/l_shift_sw_camo.png",
+      "h": "3e1fde28ed614e0d82b1fc210bc39353a49774e11a545aa6e6d504189f6dacd0",
+      "s": 167605,
+      "z": 167627
+    },
+    {
+      "p": "Assets/shiftwing/m_shift.glb",
+      "h": "97b1ecc5302736aeb5f7aa3b257e46b0f58a5d49ff1f7f62dc2284a78f54e79b",
+      "s": 739028,
+      "z": 285233
+    },
+    {
+      "p": "Assets/shiftwing/m_shift_sw_camo.png",
+      "h": "3e1fde28ed614e0d82b1fc210bc39353a49774e11a545aa6e6d504189f6dacd0",
+      "s": 167605,
+      "z": 167627
+    },
+    {
+      "p": "Assets/textures/asphalt_pit_lane/asphalt_pit_lane_Diffuse.jpg",
+      "h": "35f41f618a4342454b9a46d136b5086e8f1872a866aa1a7db2f813be3c6059d3",
+      "s": 4187951,
+      "z": 4188000
+    },
+    {
+      "p": "Assets/textures/asphalt_pit_lane/asphalt_pit_lane_Rough.jpg",
+      "h": "cf54b6ad76bd641cc5e9fc2fa0378899839c1e2a95630f844e6ed825510d0644",
+      "s": 1971034,
+      "z": 1971065
+    },
+    {
+      "p": "Assets/textures/asphalt_pit_lane/asphalt_pit_lane_nor_gl8.png",
+      "h": "972bdb00bf38073e62a14b386f2a2a6dd290759a9035d817eb4f71047c1d2350",
+      "s": 8348430,
+      "z": 8348515
+    },
+    {
+      "p": "Assets/textures/asphalt_track/asphalt_track_Diffuse.jpg",
+      "h": "742d1d79560bd661d5871afc857e981e25dcd563bfd24385cbd063ebcaeef06c",
+      "s": 3779263,
+      "z": 3779312
+    },
+    {
+      "p": "Assets/textures/asphalt_track/asphalt_track_Rough.jpg",
+      "h": "b934fb6fbe05770df95fa94fee3a12d45eb121621ce96e9b262f403d49ee493e",
+      "s": 2182047,
+      "z": 2182087
+    },
+    {
+      "p": "Assets/textures/asphalt_track/asphalt_track_nor_gl8.png",
+      "h": "45977986cc49ef0b3885773a65bd5689c511ca0919e3eaf88e096c0ef4154f23",
+      "s": 7494607,
+      "z": 7494692
+    },
+    {
+      "p": "Shells/sct_shell.glb",
+      "h": "b2ce99919db2aaca6d48a33baa7e4e512a13f0a02749940a1199559cc26c617e",
+      "s": 1938860,
+      "z": 1800768
+    },
+    {
+      "p": "Shells/sct_shell_shell_albedo.jpg",
+      "h": "62d75f82f66469b767a2b34534b40f2bb01af92934d8f28b0484bb0fdec96958",
+      "s": 704530,
+      "z": 704552
+    },
+    {
+      "p": "Shells/sct_shell_shell_normal.jpg",
+      "h": "89760abe5ad2f729458cdd99082eb03cde9df39ffba5e22ff2416920b5e3f24f",
+      "s": 730355,
+      "z": 727980
+    },
+    {
+      "p": "Shells/tex_u1_v1_diffuse.jpg",
+      "h": "588f35a0481d29a15ad294b07b2339c9d800e092135b08475a5400ace4a7bd57",
+      "s": 1406269,
+      "z": 1399960
+    },
+    {
+      "p": "Shells/tex_u1_v1_normal.jpg",
+      "h": "1dfe41b9867808c44a84ea41fe7d22539d314ffa80e7ebc24d93c05d53bdd418",
+      "s": 1360223,
+      "z": 1331792
+    }
+  ]
+}
