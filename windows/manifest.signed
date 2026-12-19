@@ -1,19 +1,25 @@
-P6zrb/5wbGkhRbi5ab5WXsA+t4C7GVtD77Gb1gssGxN/s3mtKJWTQDzUTrbZHZw4jt0C8FmO3O8MidJueZalnRBr0XmkTUwE2Jz/ABHW9kRubdE2yY0PpSz/a2oVTXrj6uz0fhYxXy1c92Q+XJXLcufB+cS+v++XB6ENq4BOyuuNXYGgfXsiq5HgQIKNDmaA2Aa2v1n61I5iSUSzl3yp9SZ27B8Na4g+CXHl8Cjj/mHZcncsRQVPoYMrlu52AwyWxcnwarrvxH8NVz7/qFwBk/en3J2+jufJqrX8GGPqd8OnD3DuBMpZvfrWtZxUawGzAKY+YSPve9oZnyzKtWaT5p8PqQZN1nSGUpkXtV2IG3KKgJsI+3ferd8bLcShgxaONke6K+XRAP1DI1WxBaYp2ptT94PSm3r+r9xiJ1MgRH2qBvv0OQHRLbg8Cd/bHi1/2U1YHud81HDkwHGJoRSF+jvnApzcH4a36JjVuRcr5CKygbW4vgFZt2MhvF9wyYcfvif/uibK34FTBz4P5sNQsudfe0hAVjKeo/JWuFK1a6df573cdbacF1s+ma1/LbbEvn+XI/3vGM8ykWsLPO0dOIpjgjPlBvFD9KgqEscQ/lxc4nYXy3T+ih7cbUSOoiPkVZBaP8J16NV0uXKg4jvlpie/3b+893leo+2Gvpixeyo=
+YV+F5aYNtlCpySwmMT2qLXWRcnh43SwJRThay69atA1L0D78Ysxr82ircr9mCoL+KNMcB9839eMRofd+evFS3fkkH9gET4rQfffAnccFnJxnUIyS+82ok1miOmqy1oz4Y+pNJNDdkxy5IRTzUv6v0dIr4NKXJ0bkHPLejf6llcXiHpHNlbV5OaB3hUo+WXYOZDLSMOcaT+PZ/PqIt9S4yPG0+USSEeVnD3drebXUYzkUfRndJsIlQLOGbx4I3WYyZ+km8lB2OFtiaLdT4Xwea7Q5NFbz+rM9bJdpFeyMNmhcpZ4P/Zs4n96UEgy69EtZdNsanZAP+Q902TPBrQw4zL4c/zYMh4anh9+qvXTwP32wZJcO8NGLMv/QdaZiwsq22f7Lml6jdpj0HM9NJAYJuqEpJPPWS0kIbk4oQ+9GBEVNJJvTRAkrccRWqANINPlUzcSFpm31MG+zTmNjrIXe2hXxaLCceg+2mPo7fChZ/bFm4065CTboRrwZ+WmpX5UtV5YMmQ0tpiC4uC8JyklyGXINTOi2vBtvfT1+l30hoiCiu3t7Y7NPHEj+RfZdQjIVAtbQR8pJ3ppcQpod+/kJxrg5QcjyUS8T8kabok5QB871xfzsmK1QbTipnHnkqExcJe7Cadn0Owo0Xxf0Fm4V50hNRPD+cP+en4w1B3Saf9c=
 {
   "format": 1,
   "product": "shiftwing",
   "platform": "windows",
-  "version": "0.1.8",
-  "build": 9,
-  "date": "2026-12-19T18:02:28Z",
+  "version": "0.1.9",
+  "build": 10,
+  "date": "2026-12-19T20:28:17Z",
   "exe": "Shiftwing.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.1.9",
+      "build": 10,
+      "date": "2026-12-19T20:28:17Z",
+      "text": "Online firing range: host it from ONLINE > HOST, everyone lines up side by side and practices on the other team's bots, nobody can get hurt."
+    },
+    {
       "version": "0.1.8",
-      "build": 9,
+      "build": 9.0,
       "date": "2026-12-19T18:02:28Z",
       "text": "Reshaped rivers on The Spire, and cars now float and drift with the current."
     },
@@ -64,21 +70,21 @@ P6zrb/5wbGkhRbi5ab5WXsA+t4C7GVtD77Gb1gssGxN/s3mtKJWTQDzUTrbZHZw4jt0C8FmO3O8MidJu
     },
     {
       "p": "Shiftwing.pck",
-      "h": "13b1a324a5b2bedda658a7e22b3bb82f404822e2e67836c22ec4ef72990e80f9",
-      "s": 3431880,
-      "z": 2588996
+      "h": "2ebcef391c47790d2c4f3941e23f3fc489a74ef290b9672577acfba1e742ad01",
+      "s": 3433848,
+      "z": 2585514
     },
     {
       "p": "assets.pck",
-      "h": "ee81199aefcad6a05b468be1933bbe7514aaf5033b1cfb3b510d61920385258a",
-      "s": 213206636,
-      "z": 79296519
+      "h": "21705e5c116299b36191912e4b174f0598a0f7b0ac3467fefc2fd036c072d154",
+      "s": 213206620,
+      "z": 79275825
     },
     {
       "p": "version.json",
-      "h": "ab79d82d709fd594c041fe6d976c9cb120dffa33f8be1f0477334d7df4c8170e",
-      "s": 59,
-      "z": 81
+      "h": "332ca0eaf8931e264c80800bc2d306687ae5a7a93a1c3b9e66f41f8f6f7f8b04",
+      "s": 60,
+      "z": 82
     },
     {
       "p": "Assets/dirt8.hf",

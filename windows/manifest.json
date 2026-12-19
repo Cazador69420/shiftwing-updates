@@ -2,17 +2,23 @@
   "format": 1,
   "product": "shiftwing",
   "platform": "windows",
-  "version": "0.1.8",
-  "build": 9,
-  "date": "2026-12-19T18:02:28Z",
+  "version": "0.1.9",
+  "build": 10,
+  "date": "2026-12-19T20:28:17Z",
   "exe": "Shiftwing.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.1.9",
+      "build": 10,
+      "date": "2026-12-19T20:28:17Z",
+      "text": "Online firing range: host it from ONLINE > HOST, everyone lines up side by side and practices on the other team's bots, nobody can get hurt."
+    },
+    {
       "version": "0.1.8",
-      "build": 9,
+      "build": 9.0,
       "date": "2026-12-19T18:02:28Z",
       "text": "Reshaped rivers on The Spire, and cars now float and drift with the current."
     },
@@ -63,21 +69,21 @@
     },
     {
       "p": "Shiftwing.pck",
-      "h": "13b1a324a5b2bedda658a7e22b3bb82f404822e2e67836c22ec4ef72990e80f9",
-      "s": 3431880,
-      "z": 2588996
+      "h": "2ebcef391c47790d2c4f3941e23f3fc489a74ef290b9672577acfba1e742ad01",
+      "s": 3433848,
+      "z": 2585514
     },
     {
       "p": "assets.pck",
-      "h": "ee81199aefcad6a05b468be1933bbe7514aaf5033b1cfb3b510d61920385258a",
-      "s": 213206636,
-      "z": 79296519
+      "h": "21705e5c116299b36191912e4b174f0598a0f7b0ac3467fefc2fd036c072d154",
+      "s": 213206620,
+      "z": 79275825
     },
     {
       "p": "version.json",
-      "h": "ab79d82d709fd594c041fe6d976c9cb120dffa33f8be1f0477334d7df4c8170e",
-      "s": 59,
-      "z": 81
+      "h": "332ca0eaf8931e264c80800bc2d306687ae5a7a93a1c3b9e66f41f8f6f7f8b04",
+      "s": 60,
+      "z": 82
     },
     {
       "p": "Assets/dirt8.hf",
