@@ -2,17 +2,23 @@
   "format": 1,
   "product": "shiftwing",
   "platform": "linux",
-  "version": "0.1.10",
-  "build": 11,
-  "date": "2026-12-19T20:46:56Z",
+  "version": "0.1.11",
+  "build": 12,
+  "date": "2026-12-19T21:35:58Z",
   "exe": "Shiftwing.x86_64",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-linux.zip",
   "notes": [
     {
+      "version": "0.1.11",
+      "build": 12,
+      "date": "2026-12-19T21:35:58Z",
+      "text": "Bombs and missiles reworked (bigger bombs, blast circle, bomb and lock cameras, trails and markers), drive-in hangars on the island bases, half-second transform, remappable controller buttons, trees crash shifters, armour mends at your base, and H Shift flares in the air."
+    },
+    {
       "version": "0.1.10",
-      "build": 11,
+      "build": 11.0,
       "date": "2026-12-19T20:46:56Z",
       "text": "Tidier mode menu, pause now works online, picking a new class after a knockout and aiming at other players online are fixed, a new flak sound, each class keeps its own control settings, and hosts can turn on friendly fire in the firing range."
     },
@@ -68,9 +74,9 @@
   "files": [
     {
       "p": "Shiftwing.pck",
-      "h": "c4a9893f803c122036a6670a583c3638737c9c7256cd1a12e7e10b1b53245577",
-      "s": 3445480,
-      "z": 2600018
+      "h": "537128ee97bfbbb059ef101dc9ceccf9efb327ca8f205aab3289d441bc430725",
+      "s": 3488312,
+      "z": 2645646
     },
     {
       "p": "Shiftwing.x86_64",
@@ -81,13 +87,13 @@
     },
     {
       "p": "assets.pck",
-      "h": "78943d99782e63d5e811979af90304d0691a90dce156399fe31fdb750cc62204",
-      "s": 213206636,
-      "z": 79295487
+      "h": "68db1c7cca194f047881cd95b1e2d682994e3f0d06ee959614ca21b011c8839e",
+      "s": 213206684,
+      "z": 79324139
     },
     {
       "p": "version.json",
-      "h": "583b6cef981b4e833c2a18b089c51ae2cc4ee8b3a57dbf1c04107df5fe61d179",
+      "h": "9544045c30d64307dc693a2f8201a0ea3bf6c60e97acb511953312413894b914",
       "s": 61,
       "z": 83
     },
