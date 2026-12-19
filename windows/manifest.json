@@ -2,17 +2,23 @@
   "format": 1,
   "product": "shiftwing",
   "platform": "windows",
-  "version": "0.1.9",
-  "build": 10,
-  "date": "2026-12-19T20:28:17Z",
+  "version": "0.1.10",
+  "build": 11,
+  "date": "2026-12-19T20:46:56Z",
   "exe": "Shiftwing.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.1.10",
+      "build": 11,
+      "date": "2026-12-19T20:46:56Z",
+      "text": "Tidier mode menu, pause now works online, picking a new class after a knockout and aiming at other players online are fixed, a new flak sound, each class keeps its own control settings, and hosts can turn on friendly fire in the firing range."
+    },
+    {
       "version": "0.1.9",
-      "build": 10,
+      "build": 10.0,
       "date": "2026-12-19T20:28:17Z",
       "text": "Online firing range: host it from ONLINE > HOST, everyone lines up side by side and practices on the other team's bots, nobody can get hurt."
     },
@@ -69,21 +75,21 @@
     },
     {
       "p": "Shiftwing.pck",
-      "h": "2ebcef391c47790d2c4f3941e23f3fc489a74ef290b9672577acfba1e742ad01",
-      "s": 3433848,
-      "z": 2585514
+      "h": "c4a9893f803c122036a6670a583c3638737c9c7256cd1a12e7e10b1b53245577",
+      "s": 3445480,
+      "z": 2600018
     },
     {
       "p": "assets.pck",
-      "h": "21705e5c116299b36191912e4b174f0598a0f7b0ac3467fefc2fd036c072d154",
-      "s": 213206620,
-      "z": 79275825
+      "h": "78943d99782e63d5e811979af90304d0691a90dce156399fe31fdb750cc62204",
+      "s": 213206636,
+      "z": 79295487
     },
     {
       "p": "version.json",
-      "h": "332ca0eaf8931e264c80800bc2d306687ae5a7a93a1c3b9e66f41f8f6f7f8b04",
-      "s": 60,
-      "z": 82
+      "h": "583b6cef981b4e833c2a18b089c51ae2cc4ee8b3a57dbf1c04107df5fe61d179",
+      "s": 61,
+      "z": 83
     },
     {
       "p": "Assets/dirt8.hf",
