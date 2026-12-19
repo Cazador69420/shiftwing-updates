@@ -2,17 +2,23 @@
   "format": 1,
   "product": "shiftwing",
   "platform": "linux",
-  "version": "0.1.6",
-  "build": 7,
-  "date": "2026-12-19T17:02:24Z",
+  "version": "0.1.7",
+  "build": 8,
+  "date": "2026-12-19T17:22:20Z",
   "exe": "Shiftwing.x86_64",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-linux.zip",
   "notes": [
     {
+      "version": "0.1.7",
+      "build": 8,
+      "date": "2026-12-19T17:22:20Z",
+      "text": "Removed the propeller that showed on the M Shift's nose in flight, and refreshed the M and H Shift models."
+    },
+    {
       "version": "0.1.6",
-      "build": 7,
+      "build": 7.0,
       "date": "2026-12-19T17:02:24Z",
       "text": "Big update: solid house walls, mouse aiming with sensitivity settings, left-stick free look in jets, exhaust smoke and unlockable trail colors, red enemy outlines with a longer tag range, a reworked flamethrower and guided rocket, all-new sounds, a Shiftwing-only pause menu, M and L Shift model fixes with the new wagon, and a hangar click fix."
     },
@@ -44,9 +50,9 @@
   "files": [
     {
       "p": "Shiftwing.pck",
-      "h": "134f7963eddeddef391cc2a3cb90e502395d4257d3bc256d5481cffaa83c4ee3",
-      "s": 3405960,
-      "z": 2567564
+      "h": "37a6b7f53b74fa1c81cdacdf5406775e78dff324c799beaeb123d45da22fb379",
+      "s": 3406360,
+      "z": 2568122
     },
     {
       "p": "Shiftwing.x86_64",
@@ -57,13 +63,13 @@
     },
     {
       "p": "assets.pck",
-      "h": "c9e4a008ddaa1daaf64082ac6d5f6ea9704291706c69dfe6729e9b07ab2424b5",
-      "s": 213206652,
-      "z": 79286259
+      "h": "006825f8dbe5a325ee9a817a23f165a3f1a0fa2299d000e1539ebc0ffec4a834",
+      "s": 213206636,
+      "z": 79328035
     },
     {
       "p": "version.json",
-      "h": "399d971805e2e18ecada841bc6336582a9116a72dfadad728592661f853e1356",
+      "h": "4b82072520db442af6c5e271144249dbe3b8efe6525d2f54c630b6272f07b6fb",
       "s": 59,
       "z": 81
     },
