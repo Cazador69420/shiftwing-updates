@@ -2,17 +2,23 @@
   "format": 1,
   "product": "shiftwing",
   "platform": "linux",
-  "version": "0.1.7",
-  "build": 8,
-  "date": "2026-12-19T17:22:20Z",
+  "version": "0.1.8",
+  "build": 9,
+  "date": "2026-12-19T18:02:28Z",
   "exe": "Shiftwing.x86_64",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-linux.zip",
   "notes": [
     {
+      "version": "0.1.8",
+      "build": 9,
+      "date": "2026-12-19T18:02:28Z",
+      "text": "Reshaped rivers on The Spire, and cars now float and drift with the current."
+    },
+    {
       "version": "0.1.7",
-      "build": 8,
+      "build": 8.0,
       "date": "2026-12-19T17:22:20Z",
       "text": "Removed the propeller that showed on the M Shift's nose in flight, and refreshed the M and H Shift models."
     },
@@ -50,9 +56,9 @@
   "files": [
     {
       "p": "Shiftwing.pck",
-      "h": "37a6b7f53b74fa1c81cdacdf5406775e78dff324c799beaeb123d45da22fb379",
-      "s": 3406360,
-      "z": 2568122
+      "h": "13b1a324a5b2bedda658a7e22b3bb82f404822e2e67836c22ec4ef72990e80f9",
+      "s": 3431880,
+      "z": 2588996
     },
     {
       "p": "Shiftwing.x86_64",
@@ -63,13 +69,13 @@
     },
     {
       "p": "assets.pck",
-      "h": "006825f8dbe5a325ee9a817a23f165a3f1a0fa2299d000e1539ebc0ffec4a834",
+      "h": "ee81199aefcad6a05b468be1933bbe7514aaf5033b1cfb3b510d61920385258a",
       "s": 213206636,
-      "z": 79328035
+      "z": 79296519
     },
     {
       "p": "version.json",
-      "h": "4b82072520db442af6c5e271144249dbe3b8efe6525d2f54c630b6272f07b6fb",
+      "h": "ab79d82d709fd594c041fe6d976c9cb120dffa33f8be1f0477334d7df4c8170e",
       "s": 59,
       "z": 81
     },
@@ -249,9 +255,9 @@
     },
     {
       "p": "Assets/spire.world",
-      "h": "c72dea47b89b21d3b0df0ba0fe74ec6170596a4ddbb2a132008d719951435416",
+      "h": "5f47abcd1ca3ebfe7644f214b8c4704bc4c20e6ffb519ac079752c88c2c70566",
       "s": 9814021,
-      "z": 6095240
+      "z": 6098766
     },
     {
       "p": "Assets/tern.world",
