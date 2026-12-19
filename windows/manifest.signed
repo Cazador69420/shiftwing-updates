@@ -1,19 +1,25 @@
-BvaHvo0wMo9r26XFKZOid/UN/k9Wq6pIYxHATpC3qAg1JCYbS6LgqfGv0rCvqhJ9j7p47o9HuSMVUYWWcAmS5Vu5Oc9o3h2/qK+VZsQxBuloJ8w2EysC3dRrPGL9XT4QwKwSXtF/akVFcxfuP1U233KNP7AbPNSLUnsXtEOYT6+vepHn7J+QdRBM0/LneqSrHdg7kjTJC1lOrsbCJxvBO6BU0asDtSrfYKBrIVjHZX6t/FT1fk+biW5U9htoyinlJgT6pl9SqB7FLi8u6hHsT/eOkP151SlLED8/AvDlDljoJpGwwCZiTU/mvGo6ov+BV3DbmAZ6B2ZCbDSks1TIM+fw5HB6RNsPHlrZCv07GkGowoazu3Z6IBNkzpAT5ikVtx+Sr3hDerKZw9p9azIynZ6sVzZUp0oQBx5u6D5hQ/P6VshmyRfmetHUOofvBJiWn98Z5bia3Djpo/NH267miBcAOWWFVa7ZzQn/2X4Xl6pEb0W6BWRO9ymvyOD9j9sKRdxAVCdpACx9nQlgJe5esiuH8EnOfS5YrKIX4Kq889CjVGbiUzuA3Wbicz29YYEvPFaxCKXGS17DtwY8NJ+yGm0uStuQ2ABM0BeqV18wOxEmJUWz31R1+8K3ouj+8xu2xO+/lvrVVMt1PSF/kNrLoL4LEUpD8wlj+N601QExpCA=
+lSLeDFcNKOLHixJJNpurgOFm+1Ase0ZrT+M8qvwfxqmpHyB7a+W1i3/u8ffu6yPl00V56dZCKhFeneGJuq0CkMdiZa6b4fkiX7wLfdLwLv8UGOcUkhnD/8Fv0+enIcqam2XjchunIHO4N8WeBV1RB3rAIxw4X7k2Oc5kKNs7lhVeXU3TUbE+6ID0aZBwD/LKWm8r60aqCgnbrRZUR0LtDV1AgLdDodB/1igNdgRnlzV19PZdo1TWHkWuBJ1S+mn8X1yS88np37XytNeIg4wjHPi8xphNCXiS5cNpNQrCr2fpVAvxmKC3E8oAiTTvj6BZUArIq2LbLjSIl0YpMp6Vzo5FHee5kEAQXbEY9GgSYUDK5my4bZks01uFyXdcXivOCyW2szb/S69QvI16lrInGhyx6xX1+D5dMPQH6uRl8gNYJL+UgU+ltZFBReDJMutA1dhFc3JWVFcbvmsUMzb3O10sYudZq8fyMGi3OPuE0vffK1zaCDey6oG0rauWzRuG9uxgtr8z/NAm1cWR9eBABJgkbIAiyshzepNMe+bX/aCnFng1TrspI4tnmMldNzFSYj0+CbEJ2c7RJESAIszBvyFtDmU0SfYGBJQT5VALh0mdeRAvTKV/v0znGrvZNmFeDy6fOlAAPnHLoGD6DrAZ3+kUH0Gn/ONxX39++J/cnms=
 {
   "format": 1,
   "product": "shiftwing",
   "platform": "windows",
-  "version": "0.1.5",
-  "build": 6,
-  "date": "2026-12-11T15:03:57Z",
+  "version": "0.1.6",
+  "build": 7,
+  "date": "2026-12-19T17:02:24Z",
   "exe": "Shiftwing.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/ShiftwingLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.1.6",
+      "build": 7,
+      "date": "2026-12-19T17:02:24Z",
+      "text": "Big update: solid house walls, mouse aiming with sensitivity settings, left-stick free look in jets, exhaust smoke and unlockable trail colors, red enemy outlines with a longer tag range, a reworked flamethrower and guided rocket, all-new sounds, a Shiftwing-only pause menu, M and L Shift model fixes with the new wagon, and a hangar click fix."
+    },
+    {
       "version": "0.1.5",
-      "build": 6,
+      "build": 6.0,
       "date": "2026-12-11T15:03:57Z",
       "text": "The Spire now has an air base on each side: park in one of your team's three hangars to change class mid-match. Bot drones no longer get stuck in the tree tops. Everyone in a match needs this update."
     },
@@ -46,19 +52,19 @@ BvaHvo0wMo9r26XFKZOid/UN/k9Wq6pIYxHATpC3qAg1JCYbS6LgqfGv0rCvqhJ9j7p47o9HuSMVUYWW
     },
     {
       "p": "Shiftwing.pck",
-      "h": "8ae26868c940e501f32de050b61eeab058bbbe1e500209db50c9ba87864dbbc8",
-      "s": 3155212,
-      "z": 2327476
+      "h": "134f7963eddeddef391cc2a3cb90e502395d4257d3bc256d5481cffaa83c4ee3",
+      "s": 3405960,
+      "z": 2567564
     },
     {
       "p": "assets.pck",
-      "h": "cc0f5fdd640b7fa3c4dfe536236c403ccb8da76e66dac235e4bc4cce7b1df376",
-      "s": 318773340,
-      "z": 186668981
+      "h": "c9e4a008ddaa1daaf64082ac6d5f6ea9704291706c69dfe6729e9b07ab2424b5",
+      "s": 213206652,
+      "z": 79286259
     },
     {
       "p": "version.json",
-      "h": "a6bac038b0935a7337c4022f5b1a7f6f5ede854615fb39b1608482d2691951dc",
+      "h": "399d971805e2e18ecada841bc6336582a9116a72dfadad728592661f853e1356",
       "s": 59,
       "z": 81
     },
@@ -238,9 +244,9 @@ BvaHvo0wMo9r26XFKZOid/UN/k9Wq6pIYxHATpC3qAg1JCYbS6LgqfGv0rCvqhJ9j7p47o9HuSMVUYWW
     },
     {
       "p": "Assets/spire.world",
-      "h": "69506eb07675e59665977a2be244c85049d196174d0db69caf699421de6e873f",
+      "h": "c72dea47b89b21d3b0df0ba0fe74ec6170596a4ddbb2a132008d719951435416",
       "s": 9814021,
-      "z": 6007981
+      "z": 6095240
     },
     {
       "p": "Assets/tern.world",
@@ -982,9 +988,9 @@ BvaHvo0wMo9r26XFKZOid/UN/k9Wq6pIYxHATpC3qAg1JCYbS6LgqfGv0rCvqhJ9j7p47o9HuSMVUYWW
     },
     {
       "p": "Assets/shiftwing/h_shift.glb",
-      "h": "f205914b297bda0ff7a99ea22939438bb52738fc5f262bad6f21d3f541b48bb5",
-      "s": 842152,
-      "z": 333997
+      "h": "09036eeab7377a38d6d0c184f687e3137ee310957065360f3104de6c2c27870b",
+      "s": 849404,
+      "z": 335102
     },
     {
       "p": "Assets/shiftwing/h_shift_sw_camo.png",
@@ -994,9 +1000,9 @@ BvaHvo0wMo9r26XFKZOid/UN/k9Wq6pIYxHATpC3qAg1JCYbS6LgqfGv0rCvqhJ9j7p47o9HuSMVUYWW
     },
     {
       "p": "Assets/shiftwing/l_shift.glb",
-      "h": "c23829aeba41593441b5e9da9d368b567b99e0c8e6b068edf4f8eb7e12e2bf90",
-      "s": 857652,
-      "z": 308933
+      "h": "8ca9443cb2fe0ce7310f2b84e98763ef20a06ded92f008992789db78d5b24b85",
+      "s": 836772,
+      "z": 302192
     },
     {
       "p": "Assets/shiftwing/l_shift_sw_camo.png",
@@ -1006,15 +1012,27 @@ BvaHvo0wMo9r26XFKZOid/UN/k9Wq6pIYxHATpC3qAg1JCYbS6LgqfGv0rCvqhJ9j7p47o9HuSMVUYWW
     },
     {
       "p": "Assets/shiftwing/m_shift.glb",
-      "h": "97b1ecc5302736aeb5f7aa3b257e46b0f58a5d49ff1f7f62dc2284a78f54e79b",
-      "s": 739028,
-      "z": 285233
+      "h": "e84d8a111e01ca3f8d06b22a4d96fd5b10af862e6bb99e89148255b0f2c30afb",
+      "s": 1073700,
+      "z": 324035
     },
     {
       "p": "Assets/shiftwing/m_shift_sw_camo.png",
       "h": "3e1fde28ed614e0d82b1fc210bc39353a49774e11a545aa6e6d504189f6dacd0",
       "s": 167605,
       "z": 167627
+    },
+    {
+      "p": "Assets/shiftwing/trailer.glb",
+      "h": "1bbda604a25726f1af605e115d0238ebc309e4f8bb9b9b83fdc4edc0bc921eb3",
+      "s": 336812,
+      "z": 219205
+    },
+    {
+      "p": "Assets/shiftwing/trailer_sw_camo.png",
+      "h": "c9c81c8a9db94aef35ed935937e369a3e147a53fa0a777914e89e0a60ce478cf",
+      "s": 173375,
+      "z": 169221
     },
     {
       "p": "Assets/textures/asphalt_pit_lane/asphalt_pit_lane_Diffuse.jpg",
@@ -1051,6 +1069,258 @@ BvaHvo0wMo9r26XFKZOid/UN/k9Wq6pIYxHATpC3qAg1JCYbS6LgqfGv0rCvqhJ9j7p47o9HuSMVUYWW
       "h": "45977986cc49ef0b3885773a65bd5689c511ca0919e3eaf88e096c0ef4154f23",
       "s": 7494607,
       "z": 7494692
+    },
+    {
+      "p": "Assets/town/barracks.glb",
+      "h": "2567432f4d1b512fb1a5ab007e1c1182d2c32b0e078bc5c873772e33738f6e2c",
+      "s": 82920,
+      "z": 9642
+    },
+    {
+      "p": "Assets/town/bunker.glb",
+      "h": "032796cd4f5dc0ab0a11fee9f6fa3380da21a1d0d04fa52273e3f1d802942236",
+      "s": 46488,
+      "z": 6348
+    },
+    {
+      "p": "Assets/town/control.glb",
+      "h": "f3dc3b9ba50f288f72d80acb39fdd373274039af550b8baf2e420229f0f80ac3",
+      "s": 74740,
+      "z": 10151
+    },
+    {
+      "p": "Assets/town/crates_a.glb",
+      "h": "690abbeaaa4f5e53b51431bd9e95f9dd2cca34e80b49876d786e7106f7080efe",
+      "s": 13176,
+      "z": 2366
+    },
+    {
+      "p": "Assets/town/crates_b.glb",
+      "h": "d44c404bacc53d835d6abe6389138537aaa685f2be6667b5e29c744e5dd4e194",
+      "s": 8904,
+      "z": 1811
+    },
+    {
+      "p": "Assets/town/flag.glb",
+      "h": "5ebf44ccdaf90c3c326e222d284964fb8ec593204c080ef43f5e24247875eab7",
+      "s": 4260,
+      "z": 1161
+    },
+    {
+      "p": "Assets/town/fort_corner.glb",
+      "h": "05f442e628ded74a99eef33de6987f9fa72afd1ce23792092c6a5e5d2d025b80",
+      "s": 16840,
+      "z": 3275
+    },
+    {
+      "p": "Assets/town/fort_gate.glb",
+      "h": "adde999a71a32707f8545608ecbe974a59ccd84323d2f7b611c82a46fb6c8f66",
+      "s": 13232,
+      "z": 2215
+    },
+    {
+      "p": "Assets/town/fort_ramp.glb",
+      "h": "c694b31d4cbb53b6211731e92562939efe28d02b790ef0805bf785a547385231",
+      "s": 7236,
+      "z": 1600
+    },
+    {
+      "p": "Assets/town/fort_wall.glb",
+      "h": "51755ebefb04428fb2851bffb56a2cfc38810ca187d29365d1fdd1db427ec946",
+      "s": 8592,
+      "z": 1568
+    },
+    {
+      "p": "Assets/town/gun.glb",
+      "h": "114381099054249fa52c69eab39b5aa0585ccfbcdb159064f9e5988b1e82a349",
+      "s": 37936,
+      "z": 6865
+    },
+    {
+      "p": "Assets/town/house_a.glb",
+      "h": "d68577edb3bf26c1ec73705332779b74e8c14a323d8ec30516e924d47aae619b",
+      "s": 90860,
+      "z": 11317
+    },
+    {
+      "p": "Assets/town/house_b.glb",
+      "h": "ec69ef8a65a310b544057400b932534992bad27128fbd68cf969ba41078e4965",
+      "s": 91792,
+      "z": 11247
+    },
+    {
+      "p": "Assets/town/house_c.glb",
+      "h": "fb2523f0553028485b24b26d6d94428e6daef45da1131f40908e37fe351e94a8",
+      "s": 91792,
+      "z": 11247
+    },
+    {
+      "p": "Assets/town/house_d.glb",
+      "h": "e5ca6399a0fd812ee8eca954eeb8d11a08c43aff2b605fe93829a07e4f067761",
+      "s": 90860,
+      "z": 11318
+    },
+    {
+      "p": "Assets/town/hut_a.glb",
+      "h": "251ac6c3fcd8407fe13810868c3f3571df3e99f9a7dc61963bc52d89c5729c95",
+      "s": 61668,
+      "z": 8197
+    },
+    {
+      "p": "Assets/town/hut_b.glb",
+      "h": "f1b6ebe231e5591a52f341bfc43a8efe12e55040f11e2391a62d98779473f0c9",
+      "s": 62640,
+      "z": 8025
+    },
+    {
+      "p": "Assets/town/hut_c.glb",
+      "h": "afd37a1c0f835d414fba2a92f99e9783df6a26f8414de3e29a8a730d20fac83b",
+      "s": 61668,
+      "z": 8119
+    },
+    {
+      "p": "Assets/town/hut_d.glb",
+      "h": "e6807018e7432c98185beda608c38aafa0ce046f1c4f9cecfc6521a51e5ace99",
+      "s": 62640,
+      "z": 8034
+    },
+    {
+      "p": "Assets/town/keep.glb",
+      "h": "b1d2a403558e1778693f6b5ce4250b19de2a6dc970bed9b37ff177f58e4ad916",
+      "s": 74924,
+      "z": 10781
+    },
+    {
+      "p": "Assets/town/lamp.glb",
+      "h": "43511572dcee2fb0850a625ef6563cc2e1c95bcb8118233d470b5f962b94111a",
+      "s": 7372,
+      "z": 1498
+    },
+    {
+      "p": "Assets/town/long_a.glb",
+      "h": "2caf68df05256e761b6385516671697e0d364584f29c234965eeb9b2bf14e613",
+      "s": 112476,
+      "z": 13495
+    },
+    {
+      "p": "Assets/town/long_b.glb",
+      "h": "7651a2165fd22dd5d1cbd02a8007193e7a47a7555f2bc69cc41fe67bb677d234",
+      "s": 110200,
+      "z": 12795
+    },
+    {
+      "p": "Assets/town/pad.glb",
+      "h": "a5669047a2bc329901a237fbacb55f93052bf8f6608d527ea5bab2f8a4a79a6b",
+      "s": 10908,
+      "z": 2223
+    },
+    {
+      "p": "Assets/town/pier.glb",
+      "h": "ae7b4c362c4220f990718b45e44b7055304542ef0d65cd0c605650efa7f38471",
+      "s": 37784,
+      "z": 6184
+    },
+    {
+      "p": "Assets/town/radar.glb",
+      "h": "a1e58c3024bfc8559d8cec4a18395e694333e5811b30e8a02cfebb3be0e0ae76",
+      "s": 36308,
+      "z": 6984
+    },
+    {
+      "p": "Assets/town/shop_a.glb",
+      "h": "248d5eed6b4d193447c0838164629a7c9fafba449903fd38e96a502a93bc9953",
+      "s": 140380,
+      "z": 15736
+    },
+    {
+      "p": "Assets/town/shop_b.glb",
+      "h": "233b512c87864fb3561b274539e584af990e6f5099f3537ca10d5317a0a74565",
+      "s": 140380,
+      "z": 15741
+    },
+    {
+      "p": "Assets/town/shop_c.glb",
+      "h": "5124a63b9e93777a9c89c8eed10cde845c695f390e787552696bc0e5d36ee198",
+      "s": 141304,
+      "z": 15611
+    },
+    {
+      "p": "Assets/town/siding_alb.jpg",
+      "h": "1be65e3940b59a4e7eb902f47da5d00ddb2b427b5ef18e7959fd82f17a3afb2c",
+      "s": 473124,
+      "z": 473146
+    },
+    {
+      "p": "Assets/town/siding_nrm.jpg",
+      "h": "8d9ceef61dbc4bd567ba1b10691c890caf74cddb9861b576f194533b7089ff7e",
+      "s": 512902,
+      "z": 512924
+    },
+    {
+      "p": "Assets/town/stall_a.glb",
+      "h": "aa6b95439267283f1383a11fedd58c532b2a7a6bbd27814fbedd22d2a5722086",
+      "s": 14036,
+      "z": 2276
+    },
+    {
+      "p": "Assets/town/stall_b.glb",
+      "h": "2800a824903f7cdc21772ca58c4b4c06e127891823be7399c0a5b525d5012425",
+      "s": 14036,
+      "z": 2279
+    },
+    {
+      "p": "Assets/town/stucco_alb.jpg",
+      "h": "1bd4c13b65d5a56615ef14d077f39b8907a71ea7cea6c2414cf55f900d03adbc",
+      "s": 704132,
+      "z": 704154
+    },
+    {
+      "p": "Assets/town/stucco_nrm.jpg",
+      "h": "539f968b2e74f111e5c4624151c1313725f9e2234b87462f8c0793513bdee669",
+      "s": 1223733,
+      "z": 1223764
+    },
+    {
+      "p": "Assets/town/tank.glb",
+      "h": "b2e73a67dd39a6db4116914d13cb25adcdbcd3fa0e0f9090501913c4dff2b74d",
+      "s": 44584,
+      "z": 7046
+    },
+    {
+      "p": "Assets/town/tent.glb",
+      "h": "22c0598582817300023619bae2358cbefde41bea81661667b0efa94624c38546",
+      "s": 14328,
+      "z": 2518
+    },
+    {
+      "p": "Assets/town/tower.glb",
+      "h": "144541db20ed3f0030243d6b837173d91e93f04dde5bb493ce616645abea6dcf",
+      "s": 41412,
+      "z": 6157
+    },
+    {
+      "p": "Assets/town/warehouse.glb",
+      "h": "b400b752b303971b392e09eebb5c94739aa421fab0e56c8d57506b7b870f5c56",
+      "s": 97092,
+      "z": 12789
+    },
+    {
+      "p": "Assets/town/water.glb",
+      "h": "8e9cddf08b4d23d9b393139344b1dd3afb55f8e2ea58875a41384d3c7e5a6878",
+      "s": 23588,
+      "z": 3840
+    },
+    {
+      "p": "Assets/town/wood_alb.jpg",
+      "h": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+      "s": 599581,
+      "z": 599603
+    },
+    {
+      "p": "Assets/town/wood_nrm.jpg",
+      "h": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+      "s": 681552,
+      "z": 681574
     },
     {
       "p": "Shells/sct_shell.glb",
